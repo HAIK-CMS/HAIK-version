@@ -1,10 +1,10 @@
 {
   "$schema": "./schema.json",
   "latest": {
-    "version": "8.0.1",
-    "description": "高速化設定がオンのとき、PHP 8 でフォームなどの画面が真っ白になる不具合と、フォームの自動返信メールを送信できないことがある不具合を修正しました。",
-    "github_release_url": "https://github.com/HAIK-CMS/HAIK/releases/tag/v8.0.1",
+    "version": "8.0.2",
+    "description": "HAIK Team 管理メニューの「システムアップデート」画面から、本体を更新できるようになりました。v8.0.1 以前からの更新は、zip の中身を FTP などで上書きしてください。",
+    "github_release_url": "https://github.com/HAIK-CMS/HAIK/releases/tag/v8.0.2",
     "update_request_url": "https://member.haik-cms.jp/index.php?update-request",
-    "released_at": "2026-12-26T00:28:32+09:00"
+    "released_at": "2026-12-26T14:07:26+09:00"
   }
 }
