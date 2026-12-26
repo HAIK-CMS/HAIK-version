@@ -1,10 +1,10 @@
 {
   "$schema": "./schema.json",
   "latest": {
-    "version": "8.0.2",
-    "description": "HAIK Team 管理メニューの「システムアップデート」画面から、本体を更新できるようになりました。v8.0.1 以前からの更新は、zip の中身を FTP などで上書きしてください。",
-    "github_release_url": "https://github.com/HAIK-CMS/HAIK/releases/tag/v8.0.2",
+    "version": "8.0.3",
+    "description": "記事のないブログカテゴリが残っているホームページで、PHP 8 にすると画面が表示されない（HTTP ERROR 500）不具合を修正しました。また、更新用 zip を手動で上書きしたときに、設置フォルダ直下の .htaccess（リダイレクトなどの独自設定）が消えないようにしました。",
+    "github_release_url": "https://github.com/HAIK-CMS/HAIK/releases/tag/v8.0.3",
     "update_request_url": "https://member.haik-cms.jp/index.php?update-request",
-    "released_at": "2026-12-26T14:07:26+09:00"
+    "released_at": "2026-12-27T00:35:33+09:00"
   }
 }
